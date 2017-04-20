@@ -1,2 +1,2 @@
-Welcome to the Scripts wiki!
-Vim cheat sheet.
+# Welcome to the Scripts wiki!
+[[Vim cheat sheet.|VIM Cheat Sheet]]
